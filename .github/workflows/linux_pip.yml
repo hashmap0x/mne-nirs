@@ -1,4 +1,4 @@
-name: 'linux / pip'
+name: 'tests / linux / pip'
 on:
   push:
     branches:
